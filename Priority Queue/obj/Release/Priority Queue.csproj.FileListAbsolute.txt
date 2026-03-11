@@ -10,3 +10,9 @@ C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\R
 C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.csproj.CoreCompileInputs.cache
 C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.dll
 C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.pdb
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\bin\Release\Priority Queue.dll
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\bin\Release\Priority Queue.pdb
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.csproj.AssemblyReference.cache
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.csproj.CoreCompileInputs.cache
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.dll
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue\obj\Release\Priority Queue.pdb

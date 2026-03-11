@@ -17,3 +17,13 @@ C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests
 C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.csproj.CopyComplete
 C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.dll
 C:\Users\jar_c\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.pdb
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\bin\Release\Priority Queue Tests.dll
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\bin\Release\Priority Queue Tests.pdb
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\bin\Release\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\bin\Release\Priority Queue.dll
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\bin\Release\Priority Queue.pdb
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.csproj.AssemblyReference.cache
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.csproj.CoreCompileInputs.cache
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority.EFB1ABC6.Up2Date
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.dll
+E:\OneDrive\Documents\My Projects\PriorityQueue\Priority Queue Tests\obj\Release\Priority Queue Tests.pdb
