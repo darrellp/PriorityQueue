@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System.Diagnostics;
 using Priority_Queue;
 
 namespace Priority_Queue_Tests
