@@ -4,8 +4,4 @@
     <OutputType>Library</OutputType>
     <RootNamespace>Priority_Queue</RootNamespace>
   </PropertyGroup>
-  <ItemGroup>
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="Microsoft.CSharp" />
-  </ItemGroup>
 </Project>
