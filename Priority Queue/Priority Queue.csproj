@@ -3,5 +3,10 @@
     <TargetFramework>net10.0</TargetFramework>
     <OutputType>Library</OutputType>
     <RootNamespace>Priority_Queue</RootNamespace>
+    <AssemblyTitle>Priority Queue</AssemblyTitle>
+    <Product>Priority Queue</Product>
+    <Copyright>Copyright ©  2014</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
   </PropertyGroup>
 </Project>
