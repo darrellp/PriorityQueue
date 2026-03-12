@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Diagnostics;
 using Priority_Queue;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace Priority_Queue_Tests
 {
