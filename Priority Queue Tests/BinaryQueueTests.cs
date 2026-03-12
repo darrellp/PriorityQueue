@@ -1,6 +1,7 @@
 ﻿using System;
 
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Assert = Microsoft.VisualStudio.TestTools.UnitTesting.Assert;
 using Priority_Queue;
 
 namespace Priority_Queue_Tests
