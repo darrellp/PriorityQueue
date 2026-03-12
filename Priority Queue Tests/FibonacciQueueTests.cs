@@ -70,7 +70,7 @@ namespace Priority_Queue_Tests
 
             // val is an integer so does not equal the added wrapper.  Implicit conversion isn't
             // done here and the equality fails
-	        Assert.AreNotEqual(added, val);
+	        Assert.AreNotEqual<object>(added, val);
 	    }
 
 	    [TestMethod]
